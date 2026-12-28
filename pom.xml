@@ -12,16 +12,16 @@
         <!-- jdk -->
         <java.version>17</java.version>
         <!-- flink -->
-        <flink.version>1.20.5</flink.version>
+        <flink.version>1.20.6</flink.version>
         <flink-connector-jdbc.version>3.4.0-1.20</flink-connector-jdbc.version>
         <flink-sql-connector-mongodb.version>2.0.0-1.20</flink-sql-connector-mongodb.version>
         <!-- datasource -->
-        <postgresql.version>42.7.14</postgresql.version>
+        <postgresql.version>42.7.15</postgresql.version>
         <!-- util -->
         <lombok.version>1.18.48</lombok.version>
         <!-- test -->
         <junit.version>6.1.3</junit.version>
-        <mockito.version>5.24.0</mockito.version>
+        <mockito.version>5.25.0</mockito.version>
         <testcontainers.version>2.0.5</testcontainers.version>
         <system-stubs.version>2.1.8</system-stubs.version>
         <allure.version>2.35.1</allure.version>
